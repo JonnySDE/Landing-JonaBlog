@@ -21,7 +21,7 @@ website:
         href: "#contacto"
     right:
       - text: "IR AL BLOG"
-        href: "blog/index.html"
+        href: "https://jona-blog-vdyh.vercel.app/"
   search: false
 
 format:
