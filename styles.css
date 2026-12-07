@@ -125,6 +125,8 @@ body,body.navbar-fixed{padding-top:0!important;margin-top:0!important}
 .navbar .navbar-nav.ms-auto .nav-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff42;border-radius:6px;padding:.52rem .8rem!important;color:#fff!important}
 .navbar .navbar-nav.ms-auto .nav-item:first-child .nav-link{background:var(--blue)!important;border-color:var(--blue);box-shadow:0 3px 10px #2864e848}
 .navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link{background:transparent!important;border-color:#ffffff42;box-shadow:none}
+.navbar .navbar-nav.ms-auto .nav-item:first-child .nav-link,
+.navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link{background:var(--blue)!important;color:#fff!important;border:1px solid var(--blue);border-radius:6px;padding:.52rem .8rem!important;box-shadow:0 3px 10px #2864e848}
 .projects .project-main{display:block;grid-template-columns:1fr}
 .project-media{position:relative;min-height:240px;aspect-ratio:16/8.5;overflow:hidden;border:1px solid #dce4ef;border-radius:12px;background:linear-gradient(145deg,#f8faff,#edf2f9);display:grid;place-items:center}
 .project-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
