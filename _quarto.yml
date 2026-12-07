@@ -22,6 +22,8 @@ website:
     right:
       - text: "IR AL BLOG"
         href: "https://jonablog-blog.vercel.app/"
+      - text: "Landing del CMS"
+        href: "https://jonytech-landing-cms.vercel.app/"
   search: false
 
 format:
